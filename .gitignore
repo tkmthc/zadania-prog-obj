@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# .NET
+bin/
+obj/
+.vs/
+
+# Windows
+Thumbs.db
